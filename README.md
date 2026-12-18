@@ -15,6 +15,12 @@ Raster is ad hoc signed and has no Apple notarization ticket. If macOS blocks th
 
 [Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/latest).
 
+## Inspect a spike
+
+Click a graph to see which apps increased their usage most over the preceding 10 seconds, or less when fewer readings are available. Drag across the graph or use **←** and **→** to move through time. Click **Live** to return. Click a card heading to sort the process list.
+
+Raster keeps the last 60 readings for each device in memory until you quit. Switching devices leaves a gap in the chart. When you hide or minimize Raster, the menu bar refreshes every three seconds and per-app recording pauses.
+
 ## Connect a device
 
 1. Verify the device’s SSH host key in Terminal and set up key-based login. Linux needs Python 3. Windows needs OpenSSH Server and PowerShell.
@@ -25,9 +31,15 @@ Press **⌘D** to switch devices and **⌘J** to switch between the terminal and
 
 ## Update or remove
 
+Use **Raster → Check for Updates…** to check manually. Homebrew users can turn on **Automatically install updates on quit** there. Raster then checks daily while running and asks Homebrew to upgrade when you quit. Closing the window keeps Raster running in the menu bar.
+
+For an earlier version or a manual upgrade, quit Raster and run
+
 ```sh
-brew upgrade --cask raster
+brew update && brew upgrade --cask izadoesdev/tap/raster
 ```
+
+To uninstall Raster, run
 
 ```sh
 brew uninstall --cask raster
