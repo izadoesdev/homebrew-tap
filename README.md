@@ -2,6 +2,8 @@
 
 Raster shows CPU, memory, disk and network activity on your Mac and on Linux or Windows devices over SSH. The Mac menu bar shows CPU and memory for the selected device.
 
+Raster is [open source under the MIT License](https://github.com/izadoesdev/raster). See the [build instructions](https://github.com/izadoesdev/raster#build-from-source) to run a local copy.
+
 ## Install
 
 Requires an Apple silicon Mac running macOS Monterey or later and [Homebrew](https://brew.sh/).
