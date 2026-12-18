@@ -1,6 +1,6 @@
 cask "raster" do
-  version "0.2.2"
-  sha256 "c3e4011696400d24e46a01f6d9e0065abd8d410dffa556648921c6296c26dd23"
+  version "0.3.0"
+  sha256 "3959779cb6c8df8d6f2371066d4c042a9dd6f2fd2c9665e096917321ef19562d"
 
   url "https://github.com/izadoesdev/homebrew-tap/releases/download/raster-v#{version}/Raster-#{version}-arm64.zip"
   name "Raster"
@@ -11,4 +11,5 @@ cask "raster" do
   depends_on macos: :monterey
 
   app "Raster.app"
+  binary "#{appdir}/Raster.app/Contents/MacOS/Raster", target: "raster"
 end

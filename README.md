@@ -11,17 +11,31 @@ Requires an Apple silicon Mac running macOS Monterey or later and [Homebrew](htt
 ```sh
 brew install --cask izadoesdev/tap/raster
 open -a Raster
+raster status
 ```
 
 Raster is ad hoc signed and has no Apple notarization ticket. If macOS blocks the first launch, review [Apple’s guidance for opening downloaded apps](https://support.apple.com/en-us/102445). Only approve an app if you trust its source.
 
 [Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/latest).
 
+## Command line
+
+The cask links the app's executable as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/7481c3032c169d1c13f3f0b85a0eb141b61ee71c/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/7481c3032c169d1c13f3f0b85a0eb141b61ee71c/skills/raster/SKILL.md).
+
+```sh
+raster top --since 5m --fields name,cpu_pct,peak_at --limit 3
+raster top --name . --fields path,memory_bytes,processes
+raster run --max-memory 2GB --json -- bun test
+raster diff before.json after.json
+```
+
+Only `--since` needs the desktop open. It reads up to five minutes of app totals held in memory. Check `complete` for gaps. The memory budget checks the launched program after it exits. Use `raster devices` to list saved hosts offline and `raster status --all` to contact all of them.
+
 ## Inspect a spike
 
 Click a graph to see which apps increased their usage most over the preceding 10 seconds, or less when fewer readings are available. Drag across the graph or use **←** and **→** to move through time. Click **Live** to return. Click a card heading to sort the process list.
 
-Raster keeps the last 60 readings for each device in memory until you quit. Switching devices leaves a gap in the chart. When you hide or minimize Raster, the menu bar refreshes every three seconds and per-app recording pauses.
+The chart keeps the last 60 detailed readings for each device in memory until you quit. Switching devices leaves a gap in the chart. When you hide or minimize Raster, the menu bar refreshes every three seconds and per-app recording pauses.
 
 ## Connect a device
 
