@@ -1,4 +1,16 @@
-# Raster
+# Homebrew tap
+
+## B-Side
+
+[Native Spotify player for Mac](https://github.com/izadoesdev/b-side). Requires Apple silicon and macOS 13 or newer.
+
+```sh
+brew install --cask izadoesdev/tap/b-side
+```
+
+Homebrew installs Spotify Soloist as a dependency. Follow the [first-launch instructions](https://github.com/izadoesdev/b-side#first-launch) to set up your own key and pair the player.
+
+## Raster
 
 Raster shows CPU, memory, disk and network activity on your Mac and on Linux or Windows devices over SSH. The Mac menu bar shows CPU and memory for the selected device.
 
@@ -16,7 +28,7 @@ raster status
 
 Raster is ad hoc signed and has no Apple notarization ticket. If macOS blocks the first launch, review [Apple’s guidance for opening downloaded apps](https://support.apple.com/en-us/102445). Only approve an app if you trust its source.
 
-[Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/latest).
+[Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/tag/raster-v0.3.0).
 
 ## Command line
 
