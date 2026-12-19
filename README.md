@@ -20,7 +20,7 @@ Raster is ad hoc signed and has no Apple notarization ticket. If macOS blocks th
 
 ## Command line
 
-The cask links the app's executable as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/7481c3032c169d1c13f3f0b85a0eb141b61ee71c/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/7481c3032c169d1c13f3f0b85a0eb141b61ee71c/skills/raster/SKILL.md).
+Homebrew installs the bundled client as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/v0.3.0/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/v0.3.0/skills/raster/SKILL.md).
 
 ```sh
 raster top --since 5m --fields name,cpu_pct,peak_at --limit 3
@@ -29,7 +29,9 @@ raster run --max-memory 2GB --json -- bun test
 raster diff before.json after.json
 ```
 
-Only `--since` needs the desktop open. It reads up to five minutes of app totals held in memory. Check `complete` for gaps. The memory budget checks the launched program after it exits. Use `raster devices` to list saved hosts offline and `raster status --all` to contact all of them.
+Only `--since` and `raster query` need the desktop open. Use `--since` to read up to five minutes of app totals held in memory. Check `complete` for gaps. For repeated requests, `raster query` accepts one JSON array of arguments per line and reuses a single dashboard connection.
+
+The memory budget checks the launched program after it exits. Use `raster devices` to list saved hosts offline and `raster status --all` to contact all of them.
 
 ## Inspect a spike
 
