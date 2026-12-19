@@ -29,7 +29,7 @@ Homebrew installs Spotify Soloist as a dependency. Follow the [first-launch inst
 
 Raster shows CPU, memory, disk and network activity on your Mac and on Linux or Windows devices over SSH. The Mac menu bar shows CPU and memory for the selected device.
 
-Right-click a live local row or press **Shift-F10** to suspend, resume, terminate or kill a process. Expand an app to choose a helper. [Process controls](https://github.com/izadoesdev/raster/tree/v0.4.0#control-a-process) require macOS support for identity-checked signals.
+Command-click individual rows or Shift-click a range. Right-click the selection or an entire group to suspend, resume, terminate or kill its processes. **⌘Delete** asks for confirmation before killing the selection. Press **⌘/** for the shortcut guide. [Process controls](https://github.com/izadoesdev/raster/tree/v0.5.0#control-a-process) require a live local reading and macOS support for identity-checked signals.
 
 Raster is [open source under the MIT License](https://github.com/izadoesdev/raster). See the [build instructions](https://github.com/izadoesdev/raster#build-from-source) to run a local copy.
 
@@ -45,11 +45,11 @@ raster status
 
 Raster is ad hoc signed and has no Apple notarization ticket. If macOS blocks the first launch, review [Apple’s guidance for opening downloaded apps](https://support.apple.com/en-us/102445). Only approve an app if you trust its source.
 
-[Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/tag/raster-v0.4.0).
+[Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/tag/raster-v0.5.0).
 
 ## Command line
 
-Homebrew installs the bundled client as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/v0.4.0/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/v0.4.0/skills/raster/SKILL.md).
+Homebrew installs the bundled client as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/v0.5.0/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/v0.5.0/skills/raster/SKILL.md).
 
 ```sh
 raster top --since 5m --fields name,cpu_pct,peak_at --limit 3
@@ -58,7 +58,7 @@ raster run --max-memory 2GB --json -- bun test
 raster diff before.json after.json
 ```
 
-Only `--since` and `raster query` need the desktop open. Use `--since` to read up to five minutes of app totals held in memory. Check `complete` for gaps. For repeated requests, `raster query` accepts one JSON array of arguments per line and reuses a single dashboard connection.
+Only `--since` and `raster query` require the desktop app to be running. Use `--since` to read up to five minutes of app totals held in memory. Check `complete` for gaps. For repeated requests, `raster query` accepts one JSON array of arguments per line and reuses a single dashboard connection.
 
 The memory budget checks the launched program after it exits. Use `raster devices` to list saved hosts offline and `raster status --all` to contact all of them.
 
@@ -66,7 +66,9 @@ The memory budget checks the launched program after it exits. Use `raster device
 
 Click a graph to see which apps increased their usage most over the preceding 10 seconds, or less when fewer readings are available. Drag across the graph or use **←** and **→** to move through time. Click **Live** to return. Click a card heading to sort the process list.
 
-The chart keeps the last 60 detailed readings for each device in memory until you quit. Switching devices leaves a gap in the chart. When you hide or minimize Raster, the menu bar refreshes every three seconds and per-app recording pauses.
+Option-click a chart to inspect its peak. **⌥⌘1–4** jump to the CPU, memory, disk and network peaks.
+
+Raster keeps recording the selected device once a second while the dashboard is hidden or minimized. Click the menu bar reading to return. The charts hold the last 60 detailed readings per device. Press **⌘P** while live to pause. Pausing or switching devices leaves a gap.
 
 ## Connect a device
 
