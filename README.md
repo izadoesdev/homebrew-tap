@@ -14,6 +14,8 @@ Homebrew installs Spotify Soloist as a dependency. Follow the [first-launch inst
 
 Raster shows CPU, memory, disk and network activity on your Mac and on Linux or Windows devices over SSH. The Mac menu bar shows CPU and memory for the selected device.
 
+Right-click a live local row or press **Shift-F10** to suspend, resume, terminate or kill a process. Expand an app to choose a helper. [Process controls](https://github.com/izadoesdev/raster/tree/v0.4.0#control-a-process) require macOS support for identity-checked signals.
+
 Raster is [open source under the MIT License](https://github.com/izadoesdev/raster). See the [build instructions](https://github.com/izadoesdev/raster#build-from-source) to run a local copy.
 
 ## Install
@@ -28,11 +30,11 @@ raster status
 
 Raster is ad hoc signed and has no Apple notarization ticket. If macOS blocks the first launch, review [Apple’s guidance for opening downloaded apps](https://support.apple.com/en-us/102445). Only approve an app if you trust its source.
 
-[Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/tag/raster-v0.3.0).
+[Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/tag/raster-v0.4.0).
 
 ## Command line
 
-Homebrew installs the bundled client as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/v0.3.0/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/v0.3.0/skills/raster/SKILL.md).
+Homebrew installs the bundled client as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/v0.4.0/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/v0.4.0/skills/raster/SKILL.md).
 
 ```sh
 raster top --since 5m --fields name,cpu_pct,peak_at --limit 3
