@@ -1,6 +1,6 @@
 cask "b-side" do
-  version "0.2.1"
-  sha256 "c9e1bc91470eab6b10a15c11740bb202af012806b1dfbd010ca5e56699e33e60"
+  version "0.2.2"
+  sha256 "dbed48150c8cb9a09e657923e39518e062d287c8d9d1f41735d5683b0a356aef"
 
   url "https://github.com/izadoesdev/b-side/releases/download/v#{version}/B-Side-#{version}-arm64.tar.xz"
   name "B-Side"
