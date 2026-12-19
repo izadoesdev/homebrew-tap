@@ -29,7 +29,7 @@ Homebrew installs Spotify Soloist as a dependency. Follow the [first-launch inst
 
 Raster shows CPU, memory, disk and network activity on your Mac and on Linux or Windows devices over SSH. The Mac menu bar shows CPU and memory for the selected device.
 
-Command-click individual rows or Shift-click a range. Right-click the selection or an entire group to suspend, resume, terminate or kill its processes. **⌘Delete** asks for confirmation before killing the selection. Press **⌘/** for the shortcut guide. [Process controls](https://github.com/izadoesdev/raster/tree/v0.5.0#control-a-process) require a live local reading and macOS support for identity-checked signals.
+Command-click individual rows or Shift-click a range. Right-click the selection or an entire group to suspend, resume, terminate or kill its processes. **⌘Delete** asks for confirmation before killing the selection. Press **⌘/** for the shortcut guide. [Process controls](https://github.com/izadoesdev/raster/tree/v0.6.0#control-a-process) require a live local reading and macOS support for identity-checked signals.
 
 Raster is [open source under the MIT License](https://github.com/izadoesdev/raster). See the [build instructions](https://github.com/izadoesdev/raster#build-from-source) to run a local copy.
 
@@ -45,14 +45,15 @@ raster status
 
 Raster is ad hoc signed and has no Apple notarization ticket. If macOS blocks the first launch, review [Apple’s guidance for opening downloaded apps](https://support.apple.com/en-us/102445). Only approve an app if you trust its source.
 
-[Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/tag/raster-v0.5.0).
+[Download the app and check its SHA-256 digest](https://github.com/izadoesdev/homebrew-tap/releases/tag/raster-v0.6.0).
 
 ## Command line
 
-Homebrew installs the bundled client as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/v0.5.0/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/v0.5.0/skills/raster/SKILL.md).
+Homebrew installs the bundled client as `raster`. Use `raster --help` for the [CLI guide](https://github.com/izadoesdev/raster/blob/v0.6.0/CLI.md) or give a coding agent the [Raster skill](https://github.com/izadoesdev/raster/blob/v0.6.0/skills/raster/SKILL.md).
 
 ```sh
 raster top --since 5m --fields name,cpu_pct,peak_at --limit 3
+raster top --since 1m --fields name,gpu_pct,peak_at --limit 5
 raster top --name . --fields path,memory_bytes,processes
 raster run --max-memory 2GB --json -- bun test
 raster diff before.json after.json
@@ -66,7 +67,11 @@ The memory budget checks the launched program after it exits. Use `raster device
 
 Click a graph to see which apps increased their usage most over the preceding 10 seconds, or less when fewer readings are available. Drag across the graph or use **←** and **→** to move through time. Click **Live** to return. Click a card heading to sort the process list.
 
-Option-click a chart to inspect its peak. **⌥⌘1–4** jump to the CPU, memory, disk and network peaks.
+Option-click a chart in **Processes** to inspect its peak. **⌥⌘1–5** jump to the CPU, memory, disk, network and GPU peaks.
+
+On Apple silicon, press **⌘5** to rank local apps by GPU time. The GPU chart shows device utilization. GPU work can overlap, so the app percentages may add up to a different number.
+
+On **This Mac**, press **⌘I** to open [Hardware](https://github.com/izadoesdev/raster/tree/v0.6.0#hardware-tab). Drag across the CPU heatmap, temperature charts or fan speeds, then switch back to **Processes** to see which apps were active at that moment. Available readings depend on your Mac.
 
 Raster keeps recording the selected device once a second while the dashboard is hidden or minimized. Click the menu bar reading to return. The charts hold the last 60 detailed readings per device. Press **⌘P** while live to pause. Pausing or switching devices leaves a gap.
 

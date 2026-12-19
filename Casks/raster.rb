@@ -1,6 +1,6 @@
 cask "raster" do
-  version "0.5.0"
-  sha256 "873df625cb3f782bc6ad625f4e2218cd97299159edf13503ac6e3d40d87e38b9"
+  version "0.6.0"
+  sha256 "477686cb5d1ac63b1b4ff6dd2350b90b9cfcf3090dad30ec0056d47247c8cf38"
 
   url "https://github.com/izadoesdev/homebrew-tap/releases/download/raster-v#{version}/Raster-#{version}-arm64.tar.xz"
   name "Raster"
