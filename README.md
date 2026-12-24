@@ -2,7 +2,7 @@
 
 ## Strata
 
-See what’s using space across drives, Git worktrees and build folders. Strata checks duplicates with SHA-256 and reuses hashes for unchanged files.
+Strata shows the largest files and folders on your Mac or other drives, plus totals for builds, dependencies and caches. It finds Git worktrees and identical files in any folder.
 
 Requires Apple silicon and macOS Monterey or later. One install includes the Mac app and the `strata` command.
 
@@ -11,7 +11,7 @@ brew install --cask izadoesdev/tap/strata
 open -a Strata
 ```
 
-[Strata 0.1.0](https://github.com/izadoesdev/homebrew-tap/releases/tag/strata-v0.1.0) is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks first launch, review [Apple’s guidance](https://support.apple.com/en-us/102445).
+[Strata 0.2.0](https://github.com/izadoesdev/homebrew-tap/releases/tag/strata-v0.2.0) is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks first launch, review [Apple’s guidance](https://support.apple.com/en-us/102445).
 
 Once the app opens, use `strata cleanup ~/Dev` to review generated files or `strata duplicates ~/Downloads` to find identical copies. Both reports leave files untouched. Run `strata --help` for all commands.
 
