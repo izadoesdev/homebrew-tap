@@ -4,6 +4,8 @@
 
 Strata shows the largest files and folders on your Mac or other drives, plus totals for builds, dependencies and caches. It finds Git worktrees and identical files in any folder.
 
+<a href="https://www.izadoesdev.com/projects/strata"><img src="https://www.izadoesdev.com/screens/strata.webp" width="640" alt="Strata showing 47.2 GB by category and the largest projects, folders and files in nine locations"></a>
+
 Requires Apple silicon and macOS Monterey or later. One install includes the Mac app and the `strata` command.
 
 ```sh
