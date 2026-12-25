@@ -13,8 +13,8 @@ cask "strata" do
   app "Strata.app"
   binary "#{appdir}/Strata.app/Contents/MacOS/Strata", target: "strata"
   bash_completion "#{appdir}/Strata.app/Contents/Resources/strata.bash"
-  fish_completion "#{appdir}/Strata.app/Contents/Resources/strata.fish"
   zsh_completion "#{appdir}/Strata.app/Contents/Resources/_strata"
+  fish_completion "#{appdir}/Strata.app/Contents/Resources/strata.fish"
 
   zap trash: [
     "~/Library/Application Support/dev.izadoes.strata",
