@@ -2,20 +2,22 @@
 
 ## Strata
 
-Strata shows the largest files and folders on your Mac or other drives, plus totals for builds, dependencies and caches. It finds Git worktrees and identical files in any folder.
+Strata is a free, open source Mac app that shows what’s using disk space and what you can safely remove. It checks Git worktrees for uncommitted changes and commits you haven’t pushed. The same install includes the `strata` command for your terminal and coding agents.
 
-<a href="https://www.izadoesdev.com/projects/strata"><img src="https://www.izadoesdev.com/screens/strata.webp" width="640" alt="Strata showing 47.2 GB by category and the largest projects, folders and files in nine locations"></a>
+<a href="https://www.izadoesdev.com/projects/strata"><img src="https://www.izadoesdev.com/screens/strata.webp" width="640" alt="Strata’s Cleanup page with 18.7 GB that is safe to remove and the reason for each item"></a>
 
-Requires Apple silicon and macOS Monterey or later. One install includes the Mac app and the `strata` command.
+Requires Apple silicon and macOS Monterey or later.
 
 ```sh
 brew install --cask izadoesdev/tap/strata
 open -a Strata
 ```
 
-[Strata 0.2.0](https://github.com/izadoesdev/homebrew-tap/releases/tag/strata-v0.2.0) is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks first launch, review [Apple’s guidance](https://support.apple.com/en-us/102445).
+[Strata 0.3.0](https://github.com/izadoesdev/strata/releases/tag/v0.3.0) is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks first launch, review [Apple’s guidance](https://support.apple.com/en-us/102445).
 
-Once the app opens, use `strata cleanup ~/Dev` to review generated files or `strata duplicates ~/Downloads` to find identical copies. Both reports leave files untouched. Run `strata --help` for all commands.
+Once the app opens, run `strata` in your terminal for an overview or `strata clean 20GB` to choose what goes to the Trash. The [command guide](https://github.com/izadoesdev/strata/blob/v0.3.0/CLI.md) has the rest, and coding agents can use the [Strata skill](https://github.com/izadoesdev/strata/blob/v0.3.0/skills/strata/SKILL.md).
+
+Strata is [open source under the MIT License](https://github.com/izadoesdev/strata).
 
 ## B-Side
 

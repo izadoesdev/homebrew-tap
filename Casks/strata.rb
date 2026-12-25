@@ -1,19 +1,23 @@
 cask "strata" do
-  version "0.2.0"
-  sha256 "d4c6308d5546d5678e608b632ce17ffc9ad1d79247df8e5ffa535fbbd023f517"
+  version "0.3.0"
+  sha256 "c59785d6be2bbf2ce6f0c28284a4a1c1436a82caae56c482e18b9c7aa989ae75"
 
-  url "https://github.com/izadoesdev/homebrew-tap/releases/download/strata-v#{version}/Strata-#{version}-arm64.tar.xz"
+  url "https://github.com/izadoesdev/strata/releases/download/v#{version}/Strata-#{version}-arm64.tar.xz"
   name "Strata"
-  desc "Explore disk usage and find Git worktrees and duplicate files"
-  homepage "https://github.com/izadoesdev/homebrew-tap#strata"
+  desc "See what uses disk space and what's safe to remove"
+  homepage "https://github.com/izadoesdev/strata"
 
   depends_on arch: :arm64
   depends_on macos: :monterey
 
   app "Strata.app"
   binary "#{appdir}/Strata.app/Contents/MacOS/Strata", target: "strata"
+  bash_completion "#{appdir}/Strata.app/Contents/Resources/strata.bash"
+  fish_completion "#{appdir}/Strata.app/Contents/Resources/strata.fish"
+  zsh_completion "#{appdir}/Strata.app/Contents/Resources/_strata"
 
   zap trash: [
+    "~/Library/Application Support/dev.izadoes.strata",
     "~/Library/Caches/dev.izadoes.strata",
     "~/Library/Preferences/dev.izadoes.strata.plist",
   ]
