@@ -1,6 +1,6 @@
 cask "strata" do
-  version "0.3.0"
-  sha256 "c59785d6be2bbf2ce6f0c28284a4a1c1436a82caae56c482e18b9c7aa989ae75"
+  version "0.4.0"
+  sha256 "a0e53179b3678cd159191889f40c4d4deebc5d0883b1c920bf3ed001dd1dc0f2"
 
   url "https://github.com/izadoesdev/strata/releases/download/v#{version}/Strata-#{version}-arm64.tar.xz"
   name "Strata"

@@ -4,7 +4,7 @@
 
 Strata is a free, open source Mac app that shows what’s using disk space and what you can safely remove. It checks Git worktrees for uncommitted changes and commits you haven’t pushed. The same install includes the `strata` command for your terminal and coding agents.
 
-<a href="https://www.izadoesdev.com/projects/strata"><img src="https://www.izadoesdev.com/screens/strata.webp" width="640" alt="Strata’s Cleanup page with 18.7 GB that is safe to remove and the reason for each item"></a>
+<a href="https://www.izadoesdev.com/projects/strata"><img src="https://www.izadoesdev.com/screens/strata.webp" width="640" alt="Strata’s Overview with 482 GB free, 40.9 GB that is safe to remove and a map of the largest items"></a>
 
 Requires Apple silicon and macOS Monterey or later.
 
@@ -13,9 +13,9 @@ brew install --cask izadoesdev/tap/strata
 open -a Strata
 ```
 
-[Strata 0.3.0](https://github.com/izadoesdev/strata/releases/tag/v0.3.0) is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks first launch, review [Apple’s guidance](https://support.apple.com/en-us/102445).
+[Strata 0.4.0](https://github.com/izadoesdev/strata/releases/tag/v0.4.0) is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks first launch, review [Apple’s guidance](https://support.apple.com/en-us/102445).
 
-Once the app opens, run `strata` in your terminal for an overview or `strata clean 20GB` to choose what goes to the Trash. The [command guide](https://github.com/izadoesdev/strata/blob/v0.3.0/CLI.md) has the rest, and coding agents can use the [Strata skill](https://github.com/izadoesdev/strata/blob/v0.3.0/skills/strata/SKILL.md).
+Once the app opens, run `strata` in your terminal for an overview or `strata clean 20GB` to choose what goes to the Trash. The [command guide](https://github.com/izadoesdev/strata/blob/v0.4.0/CLI.md) has the rest, and coding agents can use the [Strata skill](https://github.com/izadoesdev/strata/blob/v0.4.0/skills/strata/SKILL.md).
 
 Strata is [open source under the MIT License](https://github.com/izadoesdev/strata).
 
